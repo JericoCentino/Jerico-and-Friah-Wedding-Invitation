@@ -332,3 +332,72 @@ document.body.addEventListener('click', function playAudioOnce() {
         });
     }
 }, { once: true });
+
+
+/* ===========================================
+     Function to handle manual button clicks
+=========================================== */
+
+function slideCarousel(button, direction) {
+    const wrapper = button.closest('.civil-slider-wrapper');
+    const carousel = wrapper.querySelector('.civil-inner-carousel');
+    const scrollAmount = carousel.clientWidth * direction;
+    carousel.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+}
+
+// Function to automatically update arrow visibility on scroll
+function updateArrows(carousel) {
+    const wrapper = carousel.closest('.civil-slider-wrapper');
+    if (!wrapper) return;
+    
+    const prevBtn = wrapper.querySelector('.prev-btn');
+    const nextBtn = wrapper.querySelector('.next-btn');
+    
+    const tolerance = 5; 
+    const isAtStart = carousel.scrollLeft <= tolerance;
+    const isAtEnd = carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth - tolerance;
+    
+    if (isAtStart) {
+        prevBtn.classList.add('hidden');
+    } else {
+        prevBtn.classList.remove('hidden');
+    }
+    
+    if (isAtEnd) {
+        nextBtn.classList.add('hidden');
+    } else {
+        nextBtn.classList.remove('hidden');
+    }
+}
+
+// Attach click and scroll listeners to all carousels when page loads
+document.addEventListener('DOMContentLoaded', () => {
+    const wrappers = document.querySelectorAll('.civil-slider-wrapper');
+    
+    wrappers.forEach(wrapper => {
+        const carousel = wrapper.querySelector('.civil-inner-carousel');
+        const prevBtn = wrapper.querySelector('.prev-btn');
+        const nextBtn = wrapper.querySelector('.next-btn');
+        
+        if (!carousel) return;
+        
+        // Initial state check
+        updateArrows(carousel);
+        
+        // Listen to manual scrolling or swiping
+        carousel.addEventListener('scroll', () => updateArrows(carousel));
+        
+        // Attach click events to the buttons
+        if (prevBtn) {
+            prevBtn.addEventListener('click', () => {
+                slideCarousel(prevBtn, -1);
+            });
+        }
+        
+        if (nextBtn) {
+            nextBtn.addEventListener('click', () => {
+                slideCarousel(nextBtn, 1);
+            });
+        }
+    });
+});
