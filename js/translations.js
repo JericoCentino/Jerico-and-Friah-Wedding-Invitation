@@ -14,6 +14,47 @@ const siteTranslations = {
         "welcome-message": "Изключително благодарни сме, че сте в живота ни. Благодарим ви, че сте жизненоважна част от нашия път и че споделяте този специален момент с нас.",
         "btn-view-invite": "Вижте поканата",
 
+        // --- Invitation Details Page ---
+        "inv-countdown-title": "Обратно броене до нашата църковна благословия",
+        "inv-days": "ДНИ",
+        "inv-hours": "ЧАСА",
+        "inv-minutes": "МИНУТИ",
+        "inv-seconds": "СЕКУНДИ",
+        "inv-bible-quote": "„Където отидеш, и аз ще отида, и където останеш, и аз ще остана“",
+        "inv-bible-verse": "- Рут 1:16",
+        "inv-timeline-title": "Нашата програма",
+        "inv-ceremony-time": "13:00 Ч.",
+        "inv-ceremony-title": "ЦЕРЕМОНИЯ",
+        "inv-photoshoot-time": "14:30 Ч.",
+        "inv-photoshoot-title": "ФОТОСЕСИЯ",
+        "inv-toasts-time": "15:30 Ч.",
+        "inv-toasts-title": "НА ТОСТОВЕТЕ",
+        "inv-dinner-time": "16:00 Ч.",
+        "inv-dinner-title": "ВЕЧЕРЯ",
+        "inv-cake-time": "17:30 Ч.",
+        "inv-cake-title": "ТОРТА",
+        "inv-party-time": "18:00 Ч.",
+        "inv-party-title": "ВРЕМЕ ЗА ПАРТИ!",
+        "venue-ceremony-heading": "Церемонията",
+        "venue-ceremony-name": "Енория „Our Lady of the Assumption“",
+        "venue-ceremony-address": "ул. Реал, кв. Асунсион, Танауан, 6502 Лейте, Филипини",
+        "btn-navigate-1": "КЛИКНЕТЕ ЗА НАВИГАЦИЯ",
+        "venue-reception-heading": "Тържеството (Рецепция)",
+        "venue-reception-name": "Бутик курорт „La Madre“",
+        "venue-reception-address": "кв. Тангас, Толосо, Лейте 6503, Филипини",
+        "btn-navigate-2": "КЛИКНЕТЕ ЗА НАВИГАЦИЯ",
+        "dress-code-title": "Дрес код",
+        "guest-subtitle": "ГОСТИ:",
+        "ladies-title": "Дами:",
+        "ladies-desc": "Рокля / Семиформално облекло",
+        "ladies-note": "(Филипиняна са добре дошли)",
+        "gentlemen-title": "Господа:",
+        "gentlemen-desc": "Риза поло / Черен панталон или дънки / Семиформално облекло",
+        "palette-title": "ЦВЕТОВА ПАЛИТРА:",
+        "sponsor-title": "ГЛАВЕН КУМ / КУМА",
+        "btn-rsvp": "RSVP",
+        "footer-question": "Имате въпроси? Чувствайте се свободни да се свържете с нас.",
+
         // --- FAQ Page ---
         "faq-title": "Често задавани въпроси",
         "faq-q1": "Кога трябва да пристигна?",
@@ -39,6 +80,47 @@ const siteTranslations = {
         "txt-seconds": "SECONDS",
         "welcome-message": "WE ARE SO GRATEFUL TO HAVE YOU IN OUR LIVES. THANK YOU FOR BEING A VITAL PART OF OUR JOURNEY AND FOR SHARING THIS SPECIAL MOMENT WITH US.",
         "btn-view-invite": "View Invitation",
+
+        // --- Invitation Details Page ---
+        "inv-countdown-title": "Counting Down to Our Church Blessing",
+        "inv-days": "DAYS",
+        "inv-hours": "HOURS",
+        "inv-minutes": "MINUTES",
+        "inv-seconds": "SECONDS",
+        "inv-bible-quote": "“Where you go, I will go, and where you stay, I will stay”",
+        "inv-bible-verse": "- Ruth 1:16",
+        "inv-timeline-title": "Our Timeline Event",
+        "inv-ceremony-time": "1:00 PM",
+        "inv-ceremony-title": "CEREMONY",
+        "inv-photoshoot-time": "2:30 PM",
+        "inv-photoshoot-title": "PHOTOSHOOT",
+        "inv-toasts-time": "3:30 PM",
+        "inv-toasts-title": "TOASTS",
+        "inv-dinner-time": "4:00 PM",
+        "inv-dinner-title": "DINNER",
+        "inv-cake-time": "5:30 PM",
+        "inv-cake-title": "CAKE",
+        "inv-party-time": "6:00 PM",
+        "inv-party-title": "PARTY TIME!",
+        "venue-ceremony-heading": "The Ceremony",
+        "venue-ceremony-name": "Our Lady of the Assumption Parish Church",
+        "venue-ceremony-address": "Real Street, Barangay Asuncion, Tanauan, 6502 Leyte, Philippines",
+        "btn-navigate-1": "CLICK TO NAVIGATE",
+        "venue-reception-heading": "The Reception",
+        "venue-reception-name": "La Madre Boutique Resort",
+        "venue-reception-address": "Barangay Tanghas, Tolosa, Leyte 6503, Philippines",
+        "btn-navigate-2": "CLICK TO NAVIGATE",
+        "dress-code-title": "Dress Code",
+        "guest-subtitle": "GUESTS:",
+        "ladies-title": "Ladies:",
+        "ladies-desc": "Dress / Semi-formal Attire",
+        "ladies-note": "(Filipiniana are appreciated)",
+        "gentlemen-title": "Gentlemen:",
+        "gentlemen-desc": "Polo Shirt / Black Pants or Denim Jeans / Semi-formal Attire",
+        "palette-title": "COLOR PALETTE:",
+        "sponsor-title": "PRINCIPAL SPONSOR",
+        "btn-rsvp": "RSVP",
+        "footer-question": "Have questions? Feel free to reach out to us.",
 
         // --- FAQ Page ---
         "faq-title": "Frequently Asked Question",
@@ -79,5 +161,8 @@ function applyGlobalTranslations() {
     }
 }
 
-// Auto-run when any page loads
-document.addEventListener("DOMContentLoaded", applyGlobalTranslations);
+// Change this:
+// document.addEventListener("DOMContentLoaded", applyGlobalTranslations);
+
+// Use this to ensure it triggers after all dynamic content and resources load:
+window.addEventListener("load", applyGlobalTranslations);

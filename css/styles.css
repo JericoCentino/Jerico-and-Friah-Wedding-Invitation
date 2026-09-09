@@ -34,8 +34,11 @@ body {
     top: 0;
     left: 0;
     width: 100%;
+    height: 50px; /* Forces a uniform height everywhere */
     z-index: 1000;
-    padding: 12px 0;
+    padding: 0 24px; /* Handles horizontal spacing consistently */
+    display: flex;
+    align-items: center;
     transition: background-color 0.4s ease, color 0.4s ease, box-shadow 0.4s ease;
     background-color: transparent;
 }
@@ -44,7 +47,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0 24px;
+    padding: 0; /* Reset since padding is now handled by .navbar */
     width: 100%;
     max-width: 1200px;
     margin: 0 auto;
@@ -82,8 +85,8 @@ body {
 .navbar.transparent .hamburger,
 .navbar.transparent .nav-search-icon,
 .navbar.transparent .navbar-brand {
-    color: #2b2b2b;
-    text-shadow: none;
+    color: #ffffff;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
 }
 
 .navbar.scrolled {
@@ -137,6 +140,14 @@ body {
     color: #cda27a;
 }
 
+.entourage-container h1, 
+.faq-page-container h1, 
+.civil-page h1, 
+.story-page h1,
+.faq-container {
+    margin-top: 20px;
+}
+
 @media (max-width: 850px) {
     .nav-links {
         display: none;
@@ -152,10 +163,35 @@ body {
     }
 }
 
+/* =======================================
+   UNIFORM SUB-PAGE TOP SPACING FIX
+======================================= */
+.entourage-container, 
+.civil-page, 
+.story-page, 
+.faq-page-container,
+.page-container {
+    padding-top: 5px !important; 
+}
+
 
 /* =======================================
    MOBILE SIDE DRAWER
 ======================================= */
+.hamburger {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.4rem;
+    z-index: 2001;
+    transition: transform 0.3s ease;
+}
+
+.hamburger i {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* --- SIDE DRAWER ENHANCEMENT --- */
 .side-drawer {
     position: fixed;
     top: 0;
@@ -165,7 +201,8 @@ body {
     background-color: #2b2b2b;
     z-index: 2000;
     padding: 60px 24px 30px;
-    transition: left 0.35s ease;
+    transition: left 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.3);
 }
 
 .side-drawer.active {
@@ -503,7 +540,7 @@ body {
     position: relative;
     width: 100%;
     height: 100vh;
-    background: url('../images/header-img/HeroBanner.png') center/cover no-repeat;
+    background: url('../images/header-img/header-image.JPG') 50% 35%/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -515,33 +552,40 @@ body {
     background: rgba(0, 0, 0, 0.15);
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
-    padding: 80px 20px 40px 20px;
+    padding: 20px;
 }
 
 .hero-text-container {
     text-align: center;
-    margin-top: auto;
-    margin-bottom: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    z-index: 5;
+    /* Removed the heavy margin-bottom so it centers naturally */
 }
 
 .hero-names {
     font-family: 'Great Vibes', cursive;
-    font-size: clamp(48px, 8vw, 76px);
-    color: #2b2b2b;
-    text-shadow: 0 1px 3px rgba(255, 255, 255, 0.8);
+    font-size: clamp(52px, 11vw, 76px);
+    color: #fdfbf7;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
 }
 
 .hero-subtext {
     font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(20px, 4vw, 30px);
-    letter-spacing: 2px;
-    color: #333333;
-    margin-top: 10px;
+    font-size: clamp(25px, 5vw, 26px);
+    letter-spacing: 3px;
+    color: #f0e6d2;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
 }
 
+/* Pins the scroll button directly to the bottom of the banner independently */
 .scroll-down-btn {
+    position: absolute;
+    bottom: 30px;
     background: rgba(255, 255, 255, 0.85);
     border: 1px solid #2b2b2b;
     border-radius: 50%;
@@ -585,17 +629,14 @@ body {
 .page-banner {
     position: relative;
     width: 100%;
-    height: 260px;
+    height: 600px;
     margin-top: 0;
     overflow: hidden;
-    line-height: 0;
-    background: url('../images/header-img/HeroBanner.png') center 35% / cover no-repeat;
+    background: url('../images/header-img/header-image-banner.jpg') center 40% / cover no-repeat;
 }
 
 .page-banner .banner-img {
-    width: 100%;
-    height: auto;
-    display: block;
+    display: none; 
 }
 
 
@@ -617,9 +658,9 @@ body {
 }
 
 .section {
-    padding-top: 20px !important;
+    padding-top: 30px !important;
     text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 10px;
 }
 
 .script-title {
@@ -627,6 +668,7 @@ body {
     font-size: clamp(36px, 6vw, 48px);
     color: #4a3e3d;
     margin-bottom: 20px;
+    margin-top: 20px;
     font-weight: normal;
 }
 
@@ -733,7 +775,7 @@ body {
 ======================================= */
 .feature-divider {
     text-align: center;
-    margin: 30px 0;
+    margin: 10px 0;
     width: 100%;
     overflow: hidden;
 }
@@ -744,6 +786,7 @@ body {
     height: auto;
     display: block;
     margin: 0 auto;
+    border-radius: 16px;
 }
 
 
@@ -1087,7 +1130,8 @@ body {
 ======================================= */
 .page-heading-block {
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
+    margin-top: 30px;
 }
 
 .page-heading-block .script-heading {
@@ -1118,7 +1162,7 @@ body {
     color: #333333;
     max-width: 750px;
     margin: 0 auto;
-    padding: 40px 20px 30px;
+    padding: 60px 20px 50px;
     box-sizing: border-box;
 }
 
@@ -1133,7 +1177,7 @@ body {
 .entourage-row.grid-2 {
     display: flex;
     justify-content: center;
-    gap: 40px;
+    gap: 100px;
     margin-bottom: 30px;
 }
 
@@ -1651,7 +1695,7 @@ body {
         visibility: visible !important;
         opacity: 1 !important;
         background: none !important;
-       border: 1px solid #2b2b2b !important; 
+       border: 1px solid #ffffff !important; 
         border-radius: 4px !important;
         padding: 3px 5px !important;
         cursor: pointer !important;
@@ -1792,7 +1836,7 @@ body {
         display: flex;
         flex-direction: row;
         justify-content: center;
-        gap: 12px; 
+        gap: 70px; 
         padding: 0 5px;
     }
 
@@ -1920,11 +1964,12 @@ body {
     }
 
     .page-banner {
-        height: 180px;
+        height: 260px;
+        background-position: center center;
     }
 
     .page-heading-block {
-        margin-bottom: 20px;
+        margin-bottom: 5px;
     }
 
     .envelope-wrapper {
@@ -2030,11 +2075,11 @@ body {
     }
 
     .entourage-container {
-        padding: 15px 5px;
+        padding: 20px 20px;
     }
 
     .entourage-row.grid-2 {
-        gap: 25px; 
+        gap: 70px; 
     }
 
     .entourage-container h3 {

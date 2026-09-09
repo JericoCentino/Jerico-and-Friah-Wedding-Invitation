@@ -20,49 +20,46 @@
 </head>
 <body>
 
-  <!-- 1. IMAGE BANNER (Pure Graphic, No Text Overlay) -->
-  <header class="page-banner"></header>
-
-  <!-- ENTOURAGE MAIN CONTAINER -->
-  <main class="entourage-container">
-
-  <!-- 2. THE ENTOURAGE / NUPTIALS TEXT -->
-  <div class="page-heading-block">
-    <h1 class="script-heading">The Entourage</h1>
-    <h2 class="sub-heading">NUPTIALS</h2>
-  </div>
-
-  <!-- Dynamic Navbar Placeholder -->
+   <!-- DYNAMIC NAVBAR PLACEHOLDER (loaded by js/script.js, matches every other page) -->
   <div id="navbar-placeholder"></div>
 
-  <!-- ENTOURAGE CONTAINER -->
+  <!-- . IMAGE BANNER -->
+  <header class="page-banner"></header>
+
+  <!-- . THE ENTOURAGE / NUPTIALS TEXT -->
+  <div class="page-heading-block">
+    <h1 class="script-heading" id="entour-heading">The Entourage</h1>
+    <h2 class="sub-heading" id="entour-sub">NUPTIALS</h2>
+  </div>
+
+  <!-- ENTOURAGE MAIN CONTAINER -->
   <main class="entourage-container">
 
     <!-- PARENTS SECTION -->
     <div class="entourage-row grid-2">
       <div class="col col-left">
-        <h3>Parents of the Groom</h3>
+        <h3 id="txt-parents-groom">Parents of the Groom</h3>
         <p>Lorena Magnawa</p>
         <p>Atanas Angelov</p>
       </div>
       <div class="col col-right">
-        <h3>Parents of the Bride</h3>
+        <h3 id="txt-parents-bride">Parents of the Bride</h3>
         <p>Leonora Espina</p>
         <p>Fernando Espina</p>
       </div>
     </div>
 
     <!-- PRINCIPAL SPONSORS -->
-    <div class="script-title">Principal Sponsors</div>
+    <div class="script-title" id="txt-principal-sponsors">Principal Sponsors</div>
     <div class="entourage-row grid-2">
       <div class="col col-left">
-        <h3>Ninong</h3>
+        <h3 id="txt-ninong">Ninong</h3>
         <p>Libby Molina</p>
         <p>Pascual Magnawa</p>
         <p>Alex Carba</p>
       </div>
       <div class="col col-right">
-        <h3>Ninang</h3>
+        <h3 id="txt-ninang">Ninang</h3>
         <p>Nerissa Streuli</p>
         <p>Lorena Permejo</p>
         <p>Jesusa Operio</p>
@@ -70,15 +67,15 @@
     </div>
 
     <!-- SECONDARY SPONSORS -->
-    <div class="script-title">Secondary Sponsors</div>
+    <div class="script-title" id="txt-secondary-sponsors">Secondary Sponsors</div>
     <div class="entourage-row grid-2">
       <div class="col col-left">
-        <h3>Candle Sponsors</h3>
+        <h3 id="txt-candle-sponsors">Candle Sponsors</h3>
         <p>Karen Palomeras</p>
         <p>To Be Discovered</p>
       </div>
       <div class="col col-right">
-        <h3>Cord Sponsors</h3>
+        <h3 id="txt-cord-sponsors">Cord Sponsors</h3>
         <p>Rinalyn Briones</p>
         <p>Janval Centino</p>
       </div>
@@ -86,7 +83,7 @@
 
     <!-- VEIL SPONSORS -->
     <div class="single-col">
-      <h3>Veil Sponsors</h3>
+      <h3 id="txt-veil-sponsors">Veil Sponsors</h3>
       <p>Nilda Escal</p>
       <p>Julius Hernanie</p>
     </div>
@@ -94,7 +91,7 @@
     <!-- BRIDAL PARTY -->
     <div class="entourage-row grid-2">
       <div class="col col-left">
-        <h3>Groomsmen</h3>
+        <h3 id="txt-groomsmen">Groomsmen</h3>
         <p>Jeremy Centino</p>
         <p>Francis Ian Espina</p>
         <p>Ryan Valdez</p>
@@ -104,7 +101,7 @@
         <p>Regino Avila</p>
       </div>
       <div class="col col-right">
-        <h3>Bridesmaids</h3>
+        <h3 id="txt-bridesmaids">Bridesmaids</h3>
         <p>Fretzie Espina</p>
         <p>Keisha Espina</p>
         <p>Mhai Magnawa</p>
@@ -118,21 +115,23 @@
     <!-- BEARERS -->
     <div class="grid-3 bearers-row">
       <div class="col">
-        <h3>Bible Bearer</h3>
+        <h3 id="txt-bible-bearer">Bible Bearer</h3>
         <p>Francine Espina</p>
       </div>
       <div class="col">
-        <h3>Ring Bearer</h3>
+        <h3 id="txt-ring-bearer">Ring Bearer</h3>
         <p>Alonso Magnawa</p>
       </div>
       <div class="col">
-        <h3>Coin Bearer</h3>
-        <p>Kimiko Honda</p>
+        <h3 id="txt-coin-bearer">Coin Bearer</h3>
+        <p>Rhaliza Budaño</p>
       </div>
     </div>
 
   </main>
 
+  <!-- Scripts -->
+  <script src="js/translations.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>
