@@ -20,9 +20,9 @@ body {
     font-family: 'Montserrat', sans-serif;
     padding: 0 0 40px 0;
     background: 
-        linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)),
+        linear-gradient(rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.45)),
         url("../images/floral-aesthetic-background.webp") 
-        center/cover no-repeat fixed;
+        center/ 100% 100vh no-repeat fixed;
 }
 
 
@@ -564,7 +564,7 @@ body {
     align-items: center;
     gap: 8px;
     z-index: 5;
-    /* Removed the heavy margin-bottom so it centers naturally */
+    margin-top: 600px;
 }
 
 .hero-names {
@@ -582,7 +582,6 @@ body {
     text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
 }
 
-/* Pins the scroll button directly to the bottom of the banner independently */
 .scroll-down-btn {
     position: absolute;
     bottom: 30px;
@@ -1177,7 +1176,7 @@ body {
 .entourage-row.grid-2 {
     display: flex;
     justify-content: center;
-    gap: 100px;
+    gap: 40px;
     margin-bottom: 30px;
 }
 
@@ -1751,6 +1750,10 @@ body {
         transform: translateY(-80px);
     }
 
+    .hero-text-container {
+        margin-top: 50px;
+    }
+
     .countdown h2 {
         font-size: 2.2rem;
     }
@@ -1836,7 +1839,7 @@ body {
         display: flex;
         flex-direction: row;
         justify-content: center;
-        gap: 70px; 
+        gap: 30px; 
         padding: 0 5px;
     }
 
@@ -1990,6 +1993,9 @@ body {
         right: -30px;
     }
 
+    .hero-text-container {
+        margin-top: 60px;
+    }
     .sponsor-image-container {
         max-width: 400px;
     }
@@ -2079,7 +2085,7 @@ body {
     }
 
     .entourage-row.grid-2 {
-        gap: 70px; 
+        gap: 30px; 
     }
 
     .entourage-container h3 {
