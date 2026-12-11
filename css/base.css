@@ -1,0 +1,39 @@
+/* =======================================
+   1. RESET & BASE STYLES
+======================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+    padding: 0 0 40px 0;
+    background:
+        linear-gradient(rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.45)),
+        url("../images/floral-aesthetic-background.webp")
+        center/ 100% 100vh no-repeat fixed;
+}
+
+/* =======================================
+   UNIFORM SUB-PAGE TOP SPACING
+   Single owner of the gap between the
+   banner and the first content block.
+   Hero-banner page excluded on purpose.
+======================================= */
+.page-banner + main,
+.page-banner + .page-heading-block {
+    padding-top: 30px;
+}
+
+

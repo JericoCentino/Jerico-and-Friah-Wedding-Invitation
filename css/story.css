@@ -1,0 +1,140 @@
+/* =======================================
+   OUR STORY PAGE STYLES
+======================================= */
+.story-page {
+    padding-bottom: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.story-page .script-heading {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 2.3rem;
+    color: #2c2c2c;
+    text-align: center;
+}
+
+.story-container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.story-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.story-split-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.story-split-row:nth-child(even) .story-text {
+    order: 2;
+}
+.story-split-row:nth-child(even) .story-card {
+    order: 1;
+}
+
+.story-card {
+    display: flex;
+    flex-direction: column;
+    height: 380px;
+    background: transparent;
+}
+
+.story-card .story-img-wrapper,
+.story-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.img-caption {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    color: #666;
+    text-transform: uppercase;
+    display: block;
+    text-align: center;
+    margin-top: 8px;
+}
+
+.story-text h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #2c2c2c;
+}
+
+.story-text p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #4a4a4a;
+}
+
+.story-card--placeholder {
+    height: 380px;
+    border: 2px dashed #c0b4a5;
+    background: rgba(255, 255, 255, 0.35);
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.story-img-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #7d7265;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 600;
+}
+
+.story-img-placeholder i {
+    font-size: 2.2rem;
+    color: #a39585;
+}
+
+.story-closing {
+    text-align: center;
+    margin-top: 20px;
+    padding: 30px 0;
+}
+
+.story-closing h3 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+    color: #2c2c2c;
+}
+
+.story-closing p {
+    font-style: italic;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+       
