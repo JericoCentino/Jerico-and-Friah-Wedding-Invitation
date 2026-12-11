@@ -1,0 +1,73 @@
+/* =======================================
+   ENTOURAGE CONTAINER & CONTENT
+======================================= */
+.entourage-container {
+    font-family: 'Nunito', sans-serif;
+    color: #333333;
+    max-width: 750px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.entourage-container .script-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 42px;
+    text-align: center;
+    margin: 10px 0 15px 0;
+    color: #4a4a4a;
+}
+
+.entourage-row.grid-2 {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.col-left {
+    flex: 1;
+    text-align: right;
+}
+
+.col-right {
+    flex: 1;
+    text-align: left;
+}
+
+.entourage-container h3 {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin: 0 0 10px 0;
+    text-transform: uppercase;
+    color: #2b2b2b;
+    white-space: nowrap;
+}
+
+.entourage-container p {
+    font-size: 15px;
+    margin: 6px 0;
+    text-transform: uppercase;
+    color: #4a4a4a;
+    line-height: 1.4;
+}
+
+.single-col {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.grid-3.bearers-row {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+.grid-3 .col {
+    flex: 1;
+}
+
+
